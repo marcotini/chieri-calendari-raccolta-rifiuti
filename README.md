@@ -256,4 +256,4 @@ L’azienda Sunnyvale S.r.l. non potrà in alcun caso essere ritenuta responsabi
 L’utilizzo delle informazioni avviene sotto la piena ed esclusiva responsabilità dell’utente.
 
 Questa pagina è stata creata dinamicamente da GitHub Action [![update](https://github.com/sunnyvale-it/chieri-calendari-raccolta-rifiuti/actions/workflows/workflow.yaml/badge.svg)](https://github.com/sunnyvale-it/chieri-calendari-raccolta-rifiuti/actions/workflows/workflow.yaml)  
-Ultimo aggiornamento: ⚡Tue Dec 29 10:51:23 UTC 2026⚡
+Ultimo aggiornamento: ⚡Tue Dec 29 10:58:58 UTC 2026⚡
